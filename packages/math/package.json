@@ -45,7 +45,7 @@
   },
   "dependencies": {
     "@types/geojson": "^7946.0.16",
-    "d3-polygon": "^3.0.1"
+    "d3-polygon": "^3.0.2"
   },
   "publishConfig": {
     "access": "public"
