@@ -1,5 +1,9 @@
 [![npm version](https://badge.fury.io/js/%40rapid-sdk%2Fmath.svg)](https://badge.fury.io/js/%40rapid-sdk%2Fmath)
 
+> [!WARNING]
+> This project has been deprecated, and its code has moved into the [bhousel/Rapid](https://github.com/bhousel/Rapid/) repo.
+> see: https://github.com/rapideditor/rapid-sdk/issues/321
+
 # @rapid-sdk/math
 
 🧳 The rapid-sdk math library
@@ -10,7 +14,7 @@
 For example, in Node.js:
 `npm install @rapid-sdk/math`
 
-This library is distributed as an ES module. CommonJS code can still `require()` it in Node 20.19+ or 22.12+.
+The last version on npm (1.0.0-pre.5) includes both ES module and CommonJS builds. The code in this repo builds an ES module only, which CommonJS code can still `require()` in Node 20.19+ or 22.12+.
 
 
 ```js

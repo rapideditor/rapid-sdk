@@ -21,8 +21,14 @@ links:
 -->
 
 # Unreleased
+_These changes were not published to npm. 1.0.0-pre.5 is the last release._
+* ⚠️ rapid-sdk is deprecated, and its code has moved into [bhousel/Rapid](https://github.com/bhousel/Rapid) ([#321])
 * ⚠️ Packages are ES modules only; the CommonJS build (`dist/index.cjs`) is removed
   * `require('@rapid-sdk/math')` and `require('@rapid-sdk/util')` still work in Node 20.19+ or 22.12+, which can `require()` an ES module
+* Fix `geomLineIntersection` returning `null` when the segments share a start point
+* Upgrade to TypeScript 7
+
+[#321]: https://github.com/rapideditor/rapid-sdk/issues/321
 
 # 1.0.0-pre.5
 #### 2026-May-27

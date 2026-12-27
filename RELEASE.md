@@ -1,5 +1,8 @@
 # Release Checklist
 
+> [!WARNING]
+> rapid-sdk is deprecated, and 1.0.0-pre.5 was its last release. These steps are kept for reference.
+
 ## Before releasing, does the project build cleanly?
 
 ```bash

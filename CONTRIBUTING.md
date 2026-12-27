@@ -1,5 +1,8 @@
 # Contributing
 
+> [!WARNING]
+> rapid-sdk is deprecated and no longer accepts changes. Please open issues and pull requests on [bhousel/Rapid](https://github.com/bhousel/Rapid) instead.
+
 This project uses **GitHub** to track issues and manage our source code.
 - Check out the [Git Guides](https://github.com/git-guides) to learn more.
 
